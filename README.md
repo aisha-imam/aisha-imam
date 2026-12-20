@@ -1,5 +1,5 @@
 <h1 align="center">Aisha Imam</h1>
-<h3 align="center">AI Automation Specialist · n8n · Make · Zapier · Airtable</h3>
+<h3 align="center">AI Automation Engineer · n8n · Make · Zapier · Airtable</h3>
 <p align="center">I build automations that take repetitive work off small teams, with AI added only where it genuinely helps,<br>and checks so it never fails silently.</p>
 
 <p align="center">
@@ -41,4 +41,4 @@
 
 ### Work with me
 
-💼 **Upwork:** Aisha I., AI Automation Specialist
+💼 **Hire me on Upwork:** [Aisha I., AI Automation Engineer](https://www.upwork.com/freelancers/~0183103e56e77351b1)
