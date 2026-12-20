@@ -35,8 +35,10 @@
 
 1. **Map the process first:** what triggers it, who needs to know, what "done" looks like
 2. **Validate everything the AI returns** in code before it is saved or sent
-3. **One Config node per workflow**, so clients can change thresholds and wording themselves
-4. **Hand over properly:** importable workflow, written setup guide and a short video walkthrough
+3. **Test it like code:** every repo here has automated tests (103 in total) that run on each push, including broken AI replies, duplicates and bad input
+4. **Nothing fails silently:** retries on flaky steps, failed records sent to a review queue, and a shared error workflow that emails the owner the failed step and a retry link
+5. **One Config node per workflow**, so clients can change thresholds and wording themselves
+6. **Hand over properly:** importable workflow, written setup guide and a short video walkthrough
 
 ### Work with me
 
