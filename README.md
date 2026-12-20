@@ -16,7 +16,6 @@
 ### About me
 
 - 🩺 **Doctor of Veterinary Medicine** (top 5% of class) and co-author of peer-reviewed research on antimicrobial resistance and food safety
-- 🤖 **AI training and evaluation:** I write and review expert-level tasks used to test AI models, so I know where AI breaks
 - ⚙️ **Automation since 2026:** n8n, Make, Zapier and Airtable workflows for bookings, leads, invoices, hiring and reporting
 - 📊 **Field data experience** on WHO-supported vaccination verification surveys
 - 🌍 Based in Abuja, Nigeria · working with clients in every time zone
